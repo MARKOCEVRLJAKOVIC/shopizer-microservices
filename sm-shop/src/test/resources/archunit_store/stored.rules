@@ -1,0 +1,3 @@
+#
+#Wed Apr 01 18:18:20 CEST 2026
+no\ classes\ that\ reside\ in\ a\ package\ '..shop.store.api..'\ should\ depend\ on\ classes\ that\ reside\ in\ a\ package\ '..core.business.services..'=4ee304dd-6f1d-4a81-82b8-39b47bfe20d0
